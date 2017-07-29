@@ -10,9 +10,8 @@ Usage:
 * This extension is not packaged to run as a built-in extension in Photoshop CC, but it can be run in debug mode. To run as debug, you must edit `HKEY_CURRENT_USER\SOFTWARE\Adobe\CSXS.7` and add/set `PlayerDebug` to `1`.
 * The extension scripts need to be placed in a directory within `C:\Program Files (x86)\Common Files\Adobe\CEP\extensions`.
 
-Todo: currently user changes are not saved in CC preferences, so they are lost between sessions.
-
-Known issues:
+Known issues / todo:
 1. sometimes the grid stops updating or gets very laggy --- toggling show grid off/on usually fixes this issue
+2. currently user changes are not saved in CC preferences, so they are lost between sessions.
 
 
