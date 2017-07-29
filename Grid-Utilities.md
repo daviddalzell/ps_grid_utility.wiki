@@ -8,4 +8,7 @@ This panel provides direct access to all of the core grid preferences without th
 
 Todo: currently user changes are not saved in CC preferences, so they are lost between sessions.
 
+Known issues:
+1. sometimes the grid stops updating or gets very laggy --- toggling show grid off/on usually fixes this issue
+
 
