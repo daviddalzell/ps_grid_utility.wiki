@@ -6,6 +6,10 @@ This panel provides direct access to all of the core grid preferences without th
 * Grid Spacing slider can be set to snap to powers of two. This can be toggled using the checkbox at bottom of the panel(defaults to on).
 * Color preset buttons for fast color switching, or select your own custom color.
 
+Usage:
+* This extension is not packaged to run as a built-in extension in Photoshop CC, but it can be run in debug mode. To run as debug, you must edit `HKEY_CURRENT_USER\SOFTWARE\Adobe\CSXS.7` and add/set `PlayerDebug` to `1`.
+* The extension scripts need to be placed in a directory within `C:\Program Files (x86)\Common Files\Adobe\CEP\extensions`.
+
 Todo: currently user changes are not saved in CC preferences, so they are lost between sessions.
 
 Known issues:
