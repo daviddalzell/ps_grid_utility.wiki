@@ -8,7 +8,7 @@ Features:
 * Color preset buttons for fast color switching, or select your own custom color.
 
 Usage:
-* This extension is not packaged to run as a built-in extension in Photoshop CC, but it can be run in debug mode. To run as debug, you must edit `HKEY_CURRENT_USER\SOFTWARE\Adobe\CSXS.<version>` by adding or setting `PlayerDebugMode` to `1`.
+* This extension is not packaged to run as a built-in extension in Photoshop CC 2019, but it can be run in debug mode. To run as debug, you must edit `HKEY_CURRENT_USER\SOFTWARE\Adobe\CSXS.9` by adding or setting `PlayerDebugMode` to `1`.  There is a .REG file included that will set this key for CC 2019.  For other versions of CC, replace the CEP version 'CSXS.9' with corresponding CEP version number.  For example, for CC 2018, the CEP version is 8.
 * The extension scripts need to be placed in a directory within `C:\Program Files (x86)\Common Files\Adobe\CEP\extensions`.
 
 Known issues / todo:
